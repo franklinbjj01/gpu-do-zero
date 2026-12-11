@@ -34,7 +34,21 @@ What it does:
 2. PyTorch — the tool everyone uses for AI on GPU
 3. CUDA — NVIDIA's language to program the GPU directly
 
-## Test result here (CPU only, no GPU in this machine)
+## Real test result — free Google Colab, GPU Tesla T4
+
+Run on 2026-12-10, free Colab (no Colab Pro, no card), with `gpu_do_zero.py`:
+
+```
+PyTorch: 2.14.1+cu130
+CUDA available: True
+GPU: Tesla T4
+CPU 4000x4000 matrix multiply: 2.17 s
+GPU 4000x4000 matrix multiply: 0.1 s
+```
+
+**The GPU was 21.7x faster than the CPU — for free.**
+
+Local machine test (CPU only, no GPU here):
 
 ```
 === GPU DO ZERO — Franklin Almeida ===
